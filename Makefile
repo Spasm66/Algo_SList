@@ -12,5 +12,7 @@ libliste_chainee.a: liste_chainee.o
 liste_chainee.o: liste_chainee.c liste_chainee.h
 	gcc -c liste_chainee.c -o liste_chainee.o
 
+re: clean all
+
 clean:
 	rm -f *.o *.a mon_programme
